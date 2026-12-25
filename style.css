@@ -1,0 +1,209 @@
+/* basic setup*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*body design*/
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+background: linear-gradient(
+    135deg,
+    #090921,
+    #241044,
+    #101b3f
+);
+font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* main cointaner*/
+.container{
+    text-align: center;
+    padding: 40px;
+    width: 90%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+
+    box-shadow: 0 0 30px rgba(180, 100, 255, 0.3);
+}
+
+/* heading*/
+h1{
+    font-size: 38px;
+    color: #ffd700;
+    margin-bottom: 25px;
+}
+
+/* paragraph*/
+p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* input box*/
+input{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+
+    font-size: 16px;
+    text-align: center;
+
+    margin-bottom: 20px;
+}
+
+    /*button*/
+
+    button{
+        padding: 14px 30px;
+        border: none;
+        border-radius: 30px;
+        background: linear-gradient(
+        90deg,
+        #ffb347,
+        #ffcc33
+    );
+    color: #222;
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+    }
+
+    /* hover effect*/
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #ffcc33;
+}
+
+/* Hide Greeting Screen Initially */
+
+#greetingScreen {
+    display: none;
+}
+
+/* Greeting Screen Animation */
+
+#greetingScreen {
+    display: none;
+    animation: zoomIn 1.2s ease forwards;
+}
+
+/* Screen Zoom Animation */
+
+@keyframes zoomIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Heading Glow */
+
+.greeting h1 {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px gold;
+    }
+
+    to {
+        text-shadow: 0 0 30px orange,
+                     0 0 50px gold;
+    }
+}
+
+/* Name Animation */
+
+.greeting h2 {
+    animation: nameEffect 1.5s ease;
+}
+
+@keyframes nameEffect {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Message Animation */
+
+.greeting p {
+    animation: messageEffect 2s ease;
+}
+
+@keyframes messageEffect {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+/* Celebration Screen */
+#celebrationScreen {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle, #25204d, #080817);
+    color: white;
+    z-index: 20;
+    text-align: center;
+    overflow: hidden;
+}
+
+#celebrationScreen h1 {
+    margin-top: 100px;
+    color: gold;
+    font-size: 40px;
+}
+
+#fireworks {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.developer-credit {
+    margin-top: 35px;
+    text-align: center;
+    color: #ddd;
+    font-size: 13px;
+}
+
+.developer-credit h3 {
+    color: gold;
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.developer-credit p {
+    margin: 5px 0;
+}
+
